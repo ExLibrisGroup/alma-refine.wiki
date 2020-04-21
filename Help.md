@@ -66,7 +66,7 @@ Click the _Begin Refining_ button to start the refining process.
 ## Refining Records
 After you click the _Begin Refining_ button, Alma Refine will display the initial selected records and the fields from each record that are relevant for the selected refine service.
 
-![Select Refine Service](images/select-service.png)
+![Refine Records](images/refine.png)
 
 For each field, Alma displays the results from the refine service for the value in the field. Select the desired value from the drop down list. When you select a refined value, Alma Refine updates the value in the record's field ("term correction") and adds a `$0` with the URI from the service. Page through the records and select the values for each field. When you've finished refining, click the _Save_ button and Alma will update bibliographic records.
 
@@ -97,8 +97,6 @@ This section allows you to customize the settings of the refine services. The fo
 * _Service URL_: The URL of the service. Note that only the path is editable- the domain cannot be edited.
 * _Prefix_: The prefix value to be used in the URI which is added in `$0`. By default, Alma Refine will use the services preview URL.
 
-![Settings Services](images/settings-service.png)
-
 #### Refinement Fields
 This section allows you to add, remove, and customize the MARC fields which are relevant for the refinement service. The following options are available:
 * _Tag_: The MARC field tag. This field supports wildcards, such as `1xx`.
@@ -107,3 +105,5 @@ This section allows you to add, remove, and customize the MARC fields which are 
 * _Subfield 2_: To limit the relevant fields to be refined, specify values for the `$2` subfield.
 
 To remove the field, click the _x_ icon in the field header. To add a new field, click the _Add field_ button.
+
+![Settings Services](images/settings-service.png)
