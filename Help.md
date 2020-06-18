@@ -71,7 +71,7 @@ After you click the _Begin Refining_ button, Alma Refine will display the initia
 For each field, Alma displays the results from the refine service for the value in the field. Select the desired value from the drop down list. When you select a refined value, Alma Refine updates the value in the record's field ("term correction") and adds a `$0` with the URI from the service. Page through the records and select the values for each field. When you've finished refining, click the _Save_ button and Alma will update bibliographic records.
 
 ### Preview
-Some services offer a preview option. Alma Refine will show an _i_ icon. Hover over the icon and Alma Refine will display the term's preview from the service.
+Some services offer a preview option. Hover your mouse over the text of the term and Alma Refine will display the term's preview from the service.
 
 ![Preview from the Getty vocabularies](images/preview-getty.png)
 
