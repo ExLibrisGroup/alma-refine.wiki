@@ -13,6 +13,7 @@
   * [General](#general)
   * [Refine Services](#refine-services-1)
     + [Refinement Fields](#refinement-fields)
+- [Support and Issues](#support-and-issues)
 
 ## Introduction
 [Data reconciliation](https://en.wikipedia.org/wiki/Data_validation_and_reconciliation) is the process by which data points from various sources are matched and normalized. The [Reconciliation API standard](https://www.w3.org/community/reconciliation/) defines an API that enables matching entities across data sources. [OpenRefine](http://openrefine.org)  (formerly Google Refine) is a popular tool for cleaning data and includes the ability to validate data against various reconciliation sources.
@@ -107,3 +108,6 @@ This section allows you to add, remove, and customize the MARC fields which are 
 To remove the field, click the _x_ icon in the field header. To add a new field, click the _Add field_ button.
 
 ![Settings Services](images/settings-service.png)
+
+## Support and Issues
+If you need help with this app, you can open an [issue in Github](https://github.com/jweisman/alma-refine/issues).
