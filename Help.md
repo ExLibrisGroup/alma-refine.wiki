@@ -65,7 +65,12 @@ Select the refine service that you wish to use to refine your records.
 Click the _Begin Refining_ button to start the refining process.
 
 ## Refining Records
-After you click the _Begin Refining_ button, Alma Refine will display the initial selected records and the fields from each record that are relevant for the selected refine service.
+
+The refine records interface is best viewed in full screen. Change to the full screen layout by clicking the expand button. 
+
+![Expand](images/expand.png)
+
+After you click the _Begin Refining_ button, Alma Refine will display the initial selected records and the fields from each record that are relevant for the selected refine service. 
 
 ![Refine Records](images/refine.png)
 
