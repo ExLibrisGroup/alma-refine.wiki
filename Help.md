@@ -29,7 +29,7 @@ The sections below describe the functionality of the tool in detail.
 ## Refine Services
 The following refine services are supported in the Alma Refine tool.
 * [**Getty Vocabularies**](https://www.getty.edu/research/tools/vocabularies/): The Getty Vocabularies contain structured terminology for art, architecture, decorative arts, archival materials, visual surrogates, conservation, and bibliographic materials.  
-* [**Geonames**](https://www.geonames.org): The GeoNames geographical database covers all countries and contains over eleven million placenames that are available for download free of charge.
+* [**GeoNames**](https://www.geonames.org): The GeoNames geographical database covers all countries and contains over eleven million placenames that are available for download free of charge.
 * [**Wikidata**](https://www.wikidata.org/wiki/Wikidata:Main_Page): Wikidata is a free and open knowledge base that can be read and edited by both humans and machines. Wikidata acts as central storage for the structured data of its Wikimedia sister projects including Wikipedia, Wikivoyage, Wiktionary, Wikisource, and others.
 
 To request that additional services be added, please open a [Github issue](../issues).
@@ -81,7 +81,7 @@ Some services offer a preview option. Hover your mouse over the text of the term
 
 ![Preview from the Getty vocabularies](images/preview-getty.png)
 
-![Preview from Geonames](images/preview-geonames.png)
+![Preview from GeoNames](images/preview-geonames.png)
 
 ## Settings
 Alma Refine offers the option to customize settings used by the app. To access the settings screen, click the icon next to the app name and click the gearbox. 
