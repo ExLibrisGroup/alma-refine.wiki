@@ -22,7 +22,7 @@ Alma Refine is a tool inspired by OpenRefine which enables the reconciliation of
 * Identify the records you wish to refine and the service you wish to use
 * Click _Begin Refining_ and the tool displays each record and the fields relevant for the selected service
 * Select the reconciled data for each field
-* Click _Save_ and the tool updates the text in each field and adds a `$0` with the value's URI and saves the records to Alma
+* Click _Save_ and the tool updates the text in each field and adds a `$0` or `$1` with the value's URI and saves the records to Alma
 
 The sections below describe the functionality of the tool in detail.
 
@@ -74,7 +74,7 @@ After you click the _Begin Refining_ button, Alma Refine will display the initia
 
 ![Refine Records](images/refine.png)
 
-For each field, Alma displays the results from the refine service for the value in the field. Select the desired value from the drop down list. When you select a refined value, Alma Refine updates the value in the record's field ("term correction") and adds a `$0` with the URI from the service. Page through the records and select the values for each field. When you've finished refining, click the _Save_ button and Alma will update bibliographic records.
+For each field, Alma displays the results from the refine service for the value in the field. Select the desired value from the drop down list. When you select a refined value, Alma Refine updates the value in the record's field ("term correction") and adds a `$0` or `$1` with the URI from the service. Page through the records and select the values for each field. When you've finished refining, click the _Save_ button and Alma will update bibliographic records.
 
 ### Preview
 Some services offer a preview option. Hover your mouse over the text of the term and Alma Refine will display the term's preview from the service.
@@ -99,9 +99,9 @@ The following options are available in the General section:
 ### Refine Services
 This section allows you to customize the settings of the refine services. The following options are available:
 * _Name_: The name which is displayed in the service selection list.
-* _Description_: Description of the service
+* _URI Subfield_: Subfield in which to place the URI according to the MARC standard.
 * _Service URL_: The URL of the service. Note that only the path is editable- the domain cannot be edited.
-* _Prefix_: The prefix value to be used in the URI which is added in `$0`. By default, Alma Refine will use the services preview URL.
+* _Prefix_: The prefix value to be used in the URI which is added in the subfield. By default, Alma Refine will use the services preview URL.
 
 #### Refinement Fields
 This section allows you to add, remove, and customize the MARC fields which are relevant for the refinement service. The following options are available:
