@@ -44,7 +44,7 @@ Once installed, you can open the Alma Refine app within the Cloud Apps panel.
 There are three ways to select the records you wish to refine.
 
 #### Set
-Select a saved set from the Alma set managmenet functionality. To find a set, type some of the name of the set and select it from the displayed options.
+Select a saved set from the Alma set managmenet functionality. To find a set, type some of the name of an "All titles" set and select it from the displayed options.
 
 ![Select Set](images/set.png)
 
