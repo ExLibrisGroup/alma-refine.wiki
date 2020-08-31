@@ -100,9 +100,10 @@ The following options are available in the General section:
 ### Refine Services
 This section allows you to customize the settings of the refine services. The following options are available:
 * _Name_: The name which is displayed in the service selection list.
-* _URI Subfield_: Subfield in which to place the URI according to the MARC standard.
 * _Service URL_: The URL of the service. Note that only the path is editable- the domain cannot be edited.
 * _Prefix_: The prefix value to be used in the URI which is added in the subfield. By default, Alma Refine will use the services preview URL.
+* _URI Subfield_: Subfield in which to place the URI according to the MARC standard.
+* _Correct term_: Whether to update the relevant value in the bibliographic record with the term from the refine service.
 
 #### Refinement Fields
 This section allows you to add, remove, and customize the MARC fields which are relevant for the refinement service. The following options are available:
