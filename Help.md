@@ -75,7 +75,9 @@ After you click the _Begin Refining_ button, Alma Refine will display the initia
 
 ![Refine Records](images/refine.png)
 
-For each field, Alma displays the results from the refine service for the value in the field. Select the desired value from the drop down list. When you select a refined value, Alma Refine updates the value in the record's field ("term correction") and adds a `$0` or `$1` with the URI from the service. Page through the records and select the values for each field. When you've finished refining, click the _Save_ button and Alma will update bibliographic records.
+For each field, Alma displays the results from the refine service for the value in the field. Depending on configuration, text from additional subfields may be displayed when hovering your cursor over the field's current value.
+
+Select the desired value from the drop down list. When you select a refined value, Alma Refine updates the value in the record's field ("term correction") and adds a `$0` or `$1` with the URI from the service. It's also possible to disable term correction for the service in Settings. Page through the records and select the values for each field. When you've finished refining, click the _Save_ button and Alma will update bibliographic records.
 
 ### Preview
 Some services offer a preview option. Hover your mouse over the text of the term and Alma Refine will display the term's preview from the service.
@@ -110,7 +112,8 @@ This section allows you to add, remove, and customize the MARC fields which are 
 * _Tag_: The MARC field tag. This field supports wildcards, such as `1xx`.
 * _Subfield_: The subfield, i.e. `a`
 * _Indexes_: Select the indexes to search in the service. Leaving the field blank will result in no index being sent to the service
-* _Subfield 2_: To limit the relevant fields to be refined, specify values for the `$2` subfield.
+* _Hint subfields_: This option specifies additional subfields to be displayed in a "Tooltip" when refining the field. Type the value you wish to add and press "enter".
+* _Subfield 2_: To limit the relevant fields to be refined, specify values for the `$2` subfield. Type the value you wish to add and press "enter".
 
 To remove the field, click the _x_ icon in the field header. To add a new field, click the _Add field_ button.
 
