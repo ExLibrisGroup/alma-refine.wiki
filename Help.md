@@ -32,6 +32,7 @@ The following refine services are supported in the Alma Refine tool.
 * [**GeoNames**](https://www.geonames.org): The GeoNames geographical database covers all countries and contains over eleven million placenames that are available for download free of charge.
 * [**Wikidata**](https://www.wikidata.org/wiki/Wikidata:Main_Page): Wikidata is a free and open knowledge base that can be read and edited by both humans and machines. Wikidata acts as central storage for the structured data of its Wikimedia sister projects including Wikipedia, Wikivoyage, Wiktionary, Wikisource, and others.
 * [**GND**](https://lobid.org/gnd/reconcile): An OpenRefine service which exposes the [GND Integrated Authority File](https://www.dnb.de/EN/Professionell/Standardisierung/GND/gnd_node.html) maintained by the German National Library.
+* [**BNF**](https://data.bnf.fr/en/semanticweb): The authority file of the French National Library (Bibliothèque nationale de France) is aggregated in [VIAF](http://viaf.org) and exposed by the [conciliator service](https://github.com/codeforkjeff/conciliator). _The BNF is currently in beta._
 
 To request that additional services be added, please open a [Github issue](../issues).
 
