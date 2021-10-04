@@ -13,6 +13,7 @@
   * [General](#general)
   * [Refine Services](#refine-services-1)
     + [Refinement Fields](#refinement-fields)
+    + [Adding a Refine Service](#adding-a-refine-service)
 - [Support and Issues](#support-and-issues)
 
 ## Introduction
@@ -34,7 +35,7 @@ The following refine services are supported in the Alma Refine tool.
 * [**GND**](https://lobid.org/gnd/reconcile): An OpenRefine service which exposes the [GND Integrated Authority File](https://www.dnb.de/EN/Professionell/Standardisierung/GND/gnd_node.html) maintained by the German National Library.
 * [**BNF**](https://data.bnf.fr/en/semanticweb): The authority file of the French National Library (Bibliothèque nationale de France) is aggregated in [VIAF](http://viaf.org) and exposed by the [conciliator service](https://github.com/codeforkjeff/conciliator). _The BNF is currently in beta._
 
-To request that additional services be added, please open a [Github issue](../issues).
+Additional refine services can be added. See [below](#adding-a-refine-service) for more details.
 
 ## Getting Started
 First, be sure the app is installed in your Alma instance. For instructions on how to find and install Cloud Apps, see the Alma online help.
@@ -103,7 +104,7 @@ The following options are available in the General section:
 ### Refine Services
 This section allows you to customize the settings of the refine services. The following options are available:
 * _Name_: The name which is displayed in the service selection list.
-* _Service URL_: The URL of the service. Note that only the path is editable- the domain cannot be edited.
+* _Service URL_: The URL of the service. 
 * _Prefix_: The prefix value to be used in the URI which is added in the subfield. By default, Alma Refine will use the services preview URL.
 * _URI Subfield_: Subfield in which to place the URI according to the MARC standard.
 * _Correct term_: Whether to update the relevant value in the bibliographic record with the term from the refine service.
@@ -117,6 +118,9 @@ This section allows you to add, remove, and customize the MARC fields which are 
 * _Subfield 2_: To limit the relevant fields to be refined, specify values for the `$2` subfield. Type the value you wish to add and press "enter".
 
 To remove the field, click the _x_ icon in the field header. To add a new field, click the _Add field_ button.
+
+### Adding a Refine Service
+To add a new refine service, click the _Add refine service_ button. Specify a name and a service URL, click OK, then continue configuring the additional fields for the newly added service.
 
 ![Settings Services](images/settings-service.png)
 
